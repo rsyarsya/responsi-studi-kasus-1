@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Rasyadwa Arsya Irnantyanto
+NIU : 534714  
+Sesi : Jumat Pagi, Responsi Labdas 1  
+Secret String : Secret String: 468c86e6a3ebb9da52f37376aca819c634d74f1718235c5308f66fb015bd84d520261211034928
 
 ## Checklist Responsi
 
